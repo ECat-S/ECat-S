@@ -2,8 +2,6 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ECat-S/ECat-S/main/assets/welcome-animated.svg" alt="Hi, I'm E" width="560" />
-
 # ECat-S
 
 ### A curious mind exploring the world of code.
