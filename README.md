@@ -2,15 +2,13 @@
 
 <div align="center">
 
-# ECat-S
+<p align="center">
+  <img src="./assets/welcome-animated.svg" width="560" alt="Hi, I'm E 👋 " />
+</p>
 
 **Open-source software · iOS · Developer tools**
 
 *Exploring ideas, building useful things, and learning along the way.*
-
-<br/>
-
-[Repositories](https://github.com/ECat-S?tab=repositories) · [Stars](https://github.com/ECat-S?tab=stars) · [Following](https://github.com/ECat-S?tab=following)
 
 </div>
 
