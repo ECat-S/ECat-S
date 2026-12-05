@@ -16,19 +16,19 @@
 
 ---
 
-### A bit about me
+### 👋 A bit about me
 
 Hi, I'm **E**.
 
 I'm interested in software, open-source projects, and bringing useful ideas to life. I enjoy exploring how things work, experimenting with different technologies, and improving projects step by step.
 
-### What I'm interested in
+### 💻 What I'm interested in
 
 - **iOS** — apps, interface design, and platform development
 - **Open source** — discovering projects and learning from the community
 - **Software tools** — practical tools that make everyday tasks easier
 
-### Projects
+### 🚀 Projects
 
 I'm using this space to explore, maintain, and share projects.
 
@@ -37,7 +37,7 @@ You can find my public work here:
 - [Browse all repositories](https://github.com/ECat-S?tab=repositories)
 - [Explore my starred projects](https://github.com/ECat-S?tab=stars)
 
-### What matters to me
+### ✨ What matters to me
 
 Useful software. Clear documentation. Thoughtful details. Continuous improvement.
 
