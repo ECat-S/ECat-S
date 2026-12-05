@@ -1,61 +1,50 @@
-<!-- ECat-S | Profile README -->
+<!-- ECat-S | GitHub Profile README -->
 
 <div align="center">
 
 # ECat-S
 
-### A curious mind exploring the world of code.
+**Open-source software · iOS · Developer tools**
 
-*Small steps. New ideas. Endless possibilities.*
-
-<br/>
-
-[**Repositories**](https://github.com/ECat-S?tab=repositories) · [**Stars**](https://github.com/ECat-S?tab=stars) · [**Following**](https://github.com/ECat-S?tab=following)
-
-✦ ───────────────────────────── ✦
-
-</div>
-
-## 🌸 About Me
-
-Hello! I'm **E** — welcome to my GitHub profile.
-
-I enjoy discovering useful software, exploring open-source projects, and turning interesting ideas into reality.
-
-- 💻 Interested in software and open source
-- 🌱 Always learning and trying something new
-- ✨ I believe every great project starts with a small idea
-
-## 🎀 What You'll Find Here
-
-This is where I share projects, experiments, and things I find interesting.
-
-Take a look around:
-
-| | |
-|:--:|:--|
-| 📦 | [Explore my repositories](https://github.com/ECat-S?tab=repositories) |
-| ⭐ | [Projects I've starred](https://github.com/ECat-S?tab=stars) |
-| 👥 | [People I follow](https://github.com/ECat-S?tab=following) |
-
-## 🌙 A Little Reminder
-
-<div align="center">
-
-### “Keep moving forward, one line at a time.”
-
-*Stay curious. Keep creating.*
+*Exploring ideas, building useful things, and learning along the way.*
 
 <br/>
 
-✧･ﾟ: *✧･ﾟ:* 　　 *:･ﾟ✧*:･ﾟ✧
-
-**Thanks for visiting!** 🌸
+[Repositories](https://github.com/ECat-S?tab=repositories) · [Stars](https://github.com/ECat-S?tab=stars) · [Following](https://github.com/ECat-S?tab=following)
 
 </div>
 
 ---
 
+### 👋 A bit about me
+
+Hi, I'm **E**.
+
+I'm interested in software, open-source projects, and bringing useful ideas to life. I enjoy exploring how things work, experimenting with different technologies, and improving projects step by step.
+
+### 🔎 What I'm interested in
+
+- 📱 **iOS** — apps, interface design, and platform development
+- 🧩 **Open source** — discovering projects and learning from the community
+- 🛠️ **Software tools** — practical tools that make everyday tasks easier
+
+### 🚀 Projects
+
+I'm using this space to explore, maintain, and share projects.
+
+You can find my public work here:
+
+- 📦 [Browse all repositories](https://github.com/ECat-S?tab=repositories)
+- ⭐ [Explore my starred projects](https://github.com/ECat-S?tab=stars)
+
+### ✨ What matters to me
+
+Useful software. Clear documentation. Thoughtful details. Continuous improvement.
+
+---
+
 <div align="center">
-<sub>Made with ☕ by ECat-S</sub>
+
+<sub>🌱 Stay curious. Keep building. Keep improving.</sub>
+
 </div>
