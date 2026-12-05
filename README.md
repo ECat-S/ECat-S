@@ -3,12 +3,12 @@
 <div align="center">
 
 <p align="center">
-  <img src="./assets/welcome-animated.svg" width="560" alt="Hi, I'm E 👋 " />
+  <img src="./assets/welcome-animated.svg" width="560" alt="Hi, I'm E 👋" />
+  <br/>
+  <strong>Open-source software · iOS · Developer tools</strong>
+  <br/>
+  <em>Exploring ideas, building useful things, and learning along the way.</em>
 </p>
-
-**Open-source software · iOS · Developer tools**
-
-*Exploring ideas, building useful things, and learning along the way.*
 
 </div>
 
