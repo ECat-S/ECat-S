@@ -38,7 +38,6 @@ I'm using this space to explore, maintain, and share projects.
 You can find my public work here:
 
 - [Browse all repositories](https://github.com/ECat-S?tab=repositories)
-- [Explore my starred projects](https://github.com/ECat-S?tab=stars)
 
 ### ✨ What matters to me
 
