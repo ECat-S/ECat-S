@@ -1,71 +1,63 @@
-<!--
-  ECat-S · Midnight Sakura Theme
-  Built with GitHub-native Markdown and HTML only.
--->
+<!-- ECat-S | Profile README -->
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ECat-S/ECat-S/main/assets/welcome-animated.svg" alt="Hi, I'm Cat. Stay curious. Keep tinkering." width="560" />
+<img src="https://raw.githubusercontent.com/ECat-S/ECat-S/main/assets/welcome-animated.svg" alt="Hi, I'm E" width="560" />
 
-### ECat-S
+# ECat-S
 
-*Turning little ideas into something wonderful.*
+### A curious mind exploring the world of code.
 
-<br/>
-
-✦ ─────────── ⋆｡°✩°｡⋆ ─────────── ✦
-
-**Welcome to my little corner of GitHub!**
+*Small steps. New ideas. Endless possibilities.*
 
 <br/>
 
-[**Home**](https://github.com/ECat-S)　·　[**Repositories**](https://github.com/ECat-S?tab=repositories)　·　[**Stars**](https://github.com/ECat-S?tab=stars)
+[**Repositories**](https://github.com/ECat-S?tab=repositories) · [**Stars**](https://github.com/ECat-S?tab=stars) · [**Following**](https://github.com/ECat-S?tab=following)
 
-✦ ─────────── ⋆｡°✩°｡⋆ ─────────── ✦
+✦ ───────────────────────────── ✦
 
 </div>
 
 ## 🌸 About Me
 
-> A little progress every day.
->
-> Every small step brings a new possibility.
+Hello! I'm **E** — welcome to my GitHub profile.
 
-- 🎐 **Nickname:** ECat-S
-- 💻 **Interests:** Exploring software and open-source projects
-- 🌱 **Currently:** Learning, experimenting, and improving
-- ✨ **Goal:** Turning interesting ideas into reality
+I enjoy discovering useful software, exploring open-source projects, and turning interesting ideas into reality.
 
-## 🎀 Explore My GitHub
+- 💻 Interested in software and open source
+- 🌱 Always learning and trying something new
+- ✨ I believe every great project starts with a small idea
 
-<div align="center">
+## 🎀 What You'll Find Here
 
-| 🌷 | Explore |
-|:---:|:---|
-| 📦 | [My repositories](https://github.com/ECat-S?tab=repositories) |
-| ⭐ | [My starred projects](https://github.com/ECat-S?tab=stars) |
+This is where I share projects, experiments, and things I find interesting.
+
+Take a look around:
+
+| | |
+|:--:|:--|
+| 📦 | [Explore my repositories](https://github.com/ECat-S?tab=repositories) |
+| ⭐ | [Projects I've starred](https://github.com/ECat-S?tab=stars) |
 | 👥 | [People I follow](https://github.com/ECat-S?tab=following) |
 
-</div>
-
-## 🌌 A Little Inspiration
+## 🌙 A Little Reminder
 
 <div align="center">
 
-### “Even the quietest days can become precious memories.”
+### “Keep moving forward, one line at a time.”
+
+*Stay curious. Keep creating.*
 
 <br/>
 
 ✧･ﾟ: *✧･ﾟ:* 　　 *:･ﾟ✧*:･ﾟ✧
 
-**Thanks for stopping by. Have a lovely day!** 🌸
+**Thanks for visiting!** 🌸
 
 </div>
 
 ---
 
 <div align="center">
-
-<sub>Made with ☕ and a little imagination · ECat-S © 2026</sub>
-
+<sub>Made with ☕ by ECat-S</sub>
 </div>
