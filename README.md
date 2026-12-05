@@ -5,11 +5,11 @@
 
 <div align="center">
 
-# 🌙 ECat-S
+<img src="https://raw.githubusercontent.com/MiCat-S/MiCat-S/main/assets/welcome-animated.svg" alt="Hi, I'm Cat. Stay curious. Keep tinkering." width="560" />
 
-### Turning Dreams into Code, Ideas into Reality.
+### ECat-S
 
-*Creating little things with curiosity and imagination.*
+*Turning little ideas into something wonderful.*
 
 <br/>
 
