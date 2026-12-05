@@ -1,5 +1,5 @@
 <!--
-  ECat-S · Anime / Midnight Sakura theme
+  ECat-S · Midnight Sakura Theme
   Built with GitHub-native Markdown and HTML only.
 -->
 
@@ -7,36 +7,36 @@
 
 # 🌙 ECat-S
 
-### 夢をコードに、想いをかたちに。
+### Turning Dreams into Code, Ideas into Reality.
 
-*Turning little ideas into something wonderful.*
+*Creating little things with curiosity and imagination.*
 
 <br/>
 
 ✦ ─────────── ⋆｡°✩°｡⋆ ─────────── ✦
 
-**こんにちは！Welcome to my little corner of GitHub.**
+**Welcome to my little corner of GitHub!**
 
 <br/>
 
-[**主页**](https://github.com/ECat-S)　·　[**Repositories**](https://github.com/ECat-S?tab=repositories)　·　[**Stars**](https://github.com/ECat-S?tab=stars)
+[**Home**](https://github.com/ECat-S)　·　[**Repositories**](https://github.com/ECat-S?tab=repositories)　·　[**Stars**](https://github.com/ECat-S?tab=stars)
 
 ✦ ─────────── ⋆｡°✩°｡⋆ ─────────── ✦
 
 </div>
 
-## 🌸 About
+## 🌸 About Me
 
-> 静かな夜に、好きなことを少しずつ。
+> A little progress every day.
 >
-> *A little progress every day.*
+> Every small step brings a new possibility.
 
 - 🎐 **Nickname:** ECat-S
-- 💻 **兴趣：** 探索有趣的软件与开源项目
-- 🌱 **Currently:** 学习、尝试、持续进步
-- ✨ **愿望：** 把有趣的想法变成现实
+- 💻 **Interests:** Exploring software and open-source projects
+- 🌱 **Currently:** Learning, experimenting, and improving
+- ✨ **Goal:** Turning interesting ideas into reality
 
-## 🎀 My GitHub
+## 🎀 Explore My GitHub
 
 <div align="center">
 
@@ -48,13 +48,11 @@
 
 </div>
 
-## 🌌 Favorite quote
+## 🌌 A Little Inspiration
 
 <div align="center">
 
-### 「何気ない毎日も、きっと宝物。」
-
-*Even the quietest days can become precious memories.*
+### “Even the quietest days can become precious memories.”
 
 <br/>
 
